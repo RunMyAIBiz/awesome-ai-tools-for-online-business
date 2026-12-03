@@ -61,6 +61,7 @@
 
 - [Kit](https://kit.com/) - Email marketing for creators. The free plan covers your list, and paid plans add automations and sequences. 🆓
 - [Resend](https://resend.com/) - Developer-friendly email-sending API, often used with AI-built apps. 🆓
+- [Elma](https://elma.sh/) - Transactional email API plus newsletters and automations on one contact list, so app emails and marketing emails share the same unsubscribes. 🆓
 
 ## Selling and Payments
 
