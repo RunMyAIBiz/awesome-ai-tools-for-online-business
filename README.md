@@ -36,6 +36,7 @@
 - [Replit](https://replit.com/) - AI agent that builds and deploys apps from a description. Paid plans from $20/mo, with usage-based AI pricing. 💲 (see site for any free option)
 - [Base44](https://base44.com/) - No-code AI app builder with a built-in database, login and analytics. 🆓
 - [v0](https://v0.app/) - Vercel's AI builder that generates web interfaces and apps from prompts. 🆓
+- [Greta](https://greta.sh/) - Builds a web app from a plain-English description, with database, logins and screens, and hosts it at a live URL. 🆓
 
 ## AI Coding Assistants
 
