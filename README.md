@@ -26,6 +26,7 @@
 - [ChatGPT](https://chatgpt.com/) - OpenAI's all-purpose assistant for brainstorming, writing and analysis. 🆓
 - [Claude](https://claude.com/) - Anthropic's assistant for writing, analysis and long documents. 🆓
 - [Perplexity](https://www.perplexity.ai/) - AI answer engine that cites its sources, handy for market research. 🆓
+- [Nolyn Amazon product research](https://www.nolyn.ai/tools/amazon-product-research) - Compare Amazon product prices, review evidence and competing listings before choosing what to sell. 🆓
 - [Manus](https://manus.im/) - General-purpose AI agent that runs multi-step research, slide and website tasks. 🆓
 - [Genspark](https://www.genspark.ai/) - AI "super agent" workspace with agents for slides, docs and sheets. See site for plans.
 
