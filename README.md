@@ -76,6 +76,7 @@
 - [Make](https://www.make.com/) - Visual automation builder, priced by credits. 🆓
 - [n8n](https://n8n.io/) - Workflow automation you can self-host, or use their cloud version. 🆓 (self-hosted)
 - [IFTTT](https://ifttt.com/) - Simple "if this, then that" automations between apps and services. 🆓
+- [Cotton](https://www.heycotton.app) - Chrome extension that works in your own signed-in Chrome and does tasks on your sites, like filling forms or collecting data into a sheet, while you still press the buttons that send, post, pay or delete. 🆓
 
 ## Forms and Scheduling
 
