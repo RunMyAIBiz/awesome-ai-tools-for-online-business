@@ -69,6 +69,7 @@
 - [Payhip](https://payhip.com/) - Digital product and course storefront. Free plan with a transaction fee. 🆓
 - [Etsy](https://www.etsy.com/) - Marketplace for handmade and digital goods. Listing and transaction fees, and AI use must be disclosed. 🧾
 - [Amazon KDP](https://kdp.amazon.com/) - Self-publish ebooks and paperbacks on Amazon. Free to publish, royalty-based. 🧾
+- [SoldFetch eBay Fee & Profit Calculator](https://soldfetch.com/tools/ebay-fee-profit-calculator) - Estimates eBay selling fees, net profit and break-even price from sale price, costs and shipping. 🆓
 
 ## Automation
 
