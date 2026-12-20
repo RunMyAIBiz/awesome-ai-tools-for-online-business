@@ -56,6 +56,7 @@
 
 - [Canva](https://www.canva.com/) - Design tool with AI features for social posts, slides, PDFs and video. 🆓
 - [Gamma](https://gamma.app/) - AI-generated presentations, documents and one-page websites. 🆓
+- [Ace Data Cloud Studio](https://studio.acedata.cloud/) - Draft a shop’s menu poster from an existing product photo and let the customer try the same workflow on a branded page. 🧾
 
 ## Email and Audience
 
