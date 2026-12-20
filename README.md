@@ -25,6 +25,7 @@
 
 - [ChatGPT](https://chatgpt.com/) - OpenAI's all-purpose assistant for brainstorming, writing and analysis. 🆓
 - [Claude](https://claude.com/) - Anthropic's assistant for writing, analysis and long documents. 🆓
+- [ReMynd](https://remyndai.com/) - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
 - [Perplexity](https://www.perplexity.ai/) - AI answer engine that cites its sources, handy for market research. 🆓
 - [Manus](https://manus.im/) - General-purpose AI agent that runs multi-step research, slide and website tasks. 🆓
 - [Genspark](https://www.genspark.ai/) - AI "super agent" workspace with agents for slides, docs and sheets. See site for plans.
