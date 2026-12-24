@@ -67,6 +67,7 @@
 - [Stripe](https://stripe.com/) - Card payments and checkout. No monthly fee, priced per transaction. 🧾
 - [Gumroad](https://gumroad.com/) - Sell digital products with no monthly fee. Takes a percentage of each sale. 🧾
 - [Payhip](https://payhip.com/) - Digital product and course storefront. Free plan with a transaction fee. 🆓
+- [Plandalf](https://plandalf.com/) - Adds a checkout with order bumps and upsells to the website you already have, paid through your own Stripe account. Free for your first $2k in sales. 🆓
 - [Etsy](https://www.etsy.com/) - Marketplace for handmade and digital goods. Listing and transaction fees, and AI use must be disclosed. 🧾
 - [Amazon KDP](https://kdp.amazon.com/) - Self-publish ebooks and paperbacks on Amazon. Free to publish, royalty-based. 🧾
 
