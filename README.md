@@ -76,6 +76,7 @@
 - [Make](https://www.make.com/) - Visual automation builder, priced by credits. 🆓
 - [n8n](https://n8n.io/) - Workflow automation you can self-host, or use their cloud version. 🆓 (self-hosted)
 - [IFTTT](https://ifttt.com/) - Simple "if this, then that" automations between apps and services. 🆓
+- [Sofia](https://www.sofia-post.com/en/integrations/whatsapp) - Send a product photo via WhatsApp, review the suggested caption and schedule the post. 🆓
 
 ## Forms and Scheduling
 
