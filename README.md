@@ -28,6 +28,7 @@
 - [Perplexity](https://www.perplexity.ai/) - AI answer engine that cites its sources, handy for market research. 🆓
 - [Manus](https://manus.im/) - General-purpose AI agent that runs multi-step research, slide and website tasks. 🆓
 - [Genspark](https://www.genspark.ai/) - AI "super agent" workspace with agents for slides, docs and sheets. See site for plans.
+- [Leadsets](https://www.leadsets.ai/) - Connects to AI assistants to find and research potential business customers and verify work emails. 🆓
 
 ## AI App and Website Builders
 
