@@ -29,7 +29,8 @@
 - [Manus](https://manus.im/) - General-purpose AI agent that runs multi-step research, slide and website tasks. 🆓
 - [Genspark](https://www.genspark.ai/) - AI "super agent" workspace with agents for slides, docs and sheets. See site for plans.
 
-## AI App and Website Builders
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat by Seb AI Inc for business writing, analysis and coding, no sign-up needed; free models S1 Mini, S1, S1 Pro, S2, Coder and S3, premium S4/S4.1, with tools, reasoning and Seb AI Studio at /webstudio. All models trained by Seb AI Inc. 🆓
+  ## AI App and Website Builders
 
 - [Lovable](https://lovable.dev/) - Describe an app or site in plain English and it builds it, with hosting and a backend. 🆓
 - [Bolt.new](https://bolt.new/) - Browser-based AI builder for websites and web apps, with hosting included. 🆓
